@@ -20,7 +20,7 @@ These projects best represent what I build:
 <!-- AUTO:FEATURED:START -->
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**degachejs**](https://github.com/KhalidRouissi1/degachejs) ⭐ 49 | Built to simplify common tasks for Tunisian developers — from CIN & RIB validation to phone number formatting and tax ID checks. | TypeScript |
+| [**degachejs**](https://github.com/KhalidRouissi1/degachejs) ⭐ 50 | Built to simplify common tasks for Tunisian developers — from CIN & RIB validation to phone number formatting and tax ID checks. | TypeScript |
 | [**Tarjemni**](https://github.com/KhalidRouissi1/Tarjemni) ⭐ 6 | Agent-friendly CLI and AI skill for Arabic and Arabic-dialect localization, switcher planning, and RTL QA. | Rust |
 | [**darb-youtube**](https://github.com/KhalidRouissi1/darb-youtube) ⭐ 5 | Darb درب — a browser extension for daily video learning sessions, playlists, timestamped notes, and an organised workspace, with optional MCP integration. | TypeScript |
 | [**degache-go**](https://github.com/KhalidRouissi1/degache-go) ⭐ 2 | Tunisian developer utilities for the Go ecosystem. | Go |
@@ -84,7 +84,7 @@ This list refreshes automatically from my most recently updated original reposit
 ## 📊 GitHub Activity
 
 <!-- AUTO:METRICS:START -->
-**47** original public repositories · **75** stars · **10** forks · **15** primary languages
+**47** original public repositories · **76** stars · **10** forks · **15** primary languages
 <!-- AUTO:METRICS:END -->
 
 <div align="center">
